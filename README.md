@@ -25,7 +25,8 @@ new context sensitive HUD. Removed control guides from bottom of screen.
 Version 1.4.6:
 
 - **Lichii**: [Classic-Item-Slots-v1.4.6.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6.zip) (Switch buttons), [Classic-Item-Slots-v1.4.6-Xbox.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-Xbox.zip) or [Classic-Item-Slots-v1.4.6-PlayStation.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-PlayStation.zip). Install only one.
-- **Longshot (PC)**: [Longshot-OoT-Mods-v3.1.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Longshot-OoT-Mods-v3.1.zip) (see [Longshot (PC)](#longshot-pc) below).
+- **Longshot 4.0 (PC)**: [Classic-Item-Slots-v1.4.6-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-Longshot4.zip) (Switch buttons), [Classic-Item-Slots-v1.4.6-Xbox-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-Xbox-Longshot4.zip) or [Classic-Item-Slots-v1.4.6-PlayStation-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-PlayStation-Longshot4.zip). Install only one (see [Install (Longshot 4.0)](#install-longshot-40)).
+- **Longshot before 4.0 (PC)**: [Longshot-OoT-Mods-v3.1.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Longshot-OoT-Mods-v3.1.zip) (see [Longshot (PC)](#longshot-pc) below).
 
 **[Download the latest version](../../releases/latest)**: `Classic-Item-Slots-vX.zip` (Switch buttons), `-Xbox` or
 `-PlayStation`. Install only one.
@@ -98,7 +99,15 @@ Click both sticks together when playing or paused to enter edit mode. Controls a
 2. Import mod from ZIP
 3. Toggle it on
 
-## Install (Longshot)
+## Install (Longshot 4.0)
+
+1. In the Longshot Launcher, open Mods > Add mods > Add a file and pick the `-Longshot4.zip` download (not the Lichii one: its HUD layouts crash Longshot at the title screen).
+2. The mod has code, so it is marked Unsafe and starts off: switch it on and accept it.
+3. Start the game. The first start builds the mod's code into the game (a few minutes).
+
+Enemy Respawn, No Melee Auto-aim, Hit Sounds and Puzzle Chime: add their `-Lichii.zip` downloads the same way. Classic Targeting is not available for Longshot 4.0 yet.
+
+## Install (Longshot before 4.0)
 
 * Ensure Longshot Launcher is up to date and game is on latest nightly, tested on v623 as of latest build.
 * Build the game once in the Longshot Launcher if you never have.
@@ -121,6 +130,8 @@ Additional features are WIP, mod is not thoroughly tested in all scenarios. Xbox
 Planned: Incorporating edit mode into in-game options menu.
 
 ## Longshot (PC)
+
+On Longshot 4.0 and later, use the `-Longshot4.zip` downloads and the launcher's Add mods (see [Install (Longshot 4.0)](#install-longshot-40)). The all-in-one installer below is for Longshot before 4.0 only.
 
 **Longshot OoT Mods** is an all-in-one installer for Longshot that installs Classic Item Slots together with other tweaks, answer y/n per mod. Download `Longshot-OoT-Mods-v3.1.zip` from the [Download](#download) section above. Tested on Longshot nightly-623.
 
