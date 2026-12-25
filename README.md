@@ -22,10 +22,12 @@ new context sensitive HUD. Removed control guides from bottom of screen.
 
 ## Download
 
-Version 1.4.6:
+Version 1.4.7:
 
-- **Lichii**: [Classic-Item-Slots-v1.4.6.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6.zip) (Switch buttons), [Classic-Item-Slots-v1.4.6-Xbox.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-Xbox.zip) or [Classic-Item-Slots-v1.4.6-PlayStation.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-PlayStation.zip). Install only one.
-- **Longshot 4.0 (PC)**: [Classic-Item-Slots-v1.4.6-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-Longshot4.zip) (Switch buttons), [Classic-Item-Slots-v1.4.6-Xbox-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-Xbox-Longshot4.zip) or [Classic-Item-Slots-v1.4.6-PlayStation-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Classic-Item-Slots-v1.4.6-PlayStation-Longshot4.zip). Install only one (see [Install (Longshot 4.0)](#install-longshot-40)).
+- **Lichii**: [Classic-Item-Slots-v1.4.7.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Item-Slots-v1.4.7.zip) (Switch buttons), [Classic-Item-Slots-v1.4.7-Xbox.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Item-Slots-v1.4.7-Xbox.zip) or [Classic-Item-Slots-v1.4.7-PlayStation.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Item-Slots-v1.4.7-PlayStation.zip). Install only one.
+- **Longshot 4.0 (PC)**: [Classic-Item-Slots-v1.4.7-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Item-Slots-v1.4.7-Longshot4.zip) (Switch buttons), [Classic-Item-Slots-v1.4.7-Xbox-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Item-Slots-v1.4.7-Xbox-Longshot4.zip) or [Classic-Item-Slots-v1.4.7-PlayStation-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Item-Slots-v1.4.7-PlayStation-Longshot4.zip). Install only one (see [Install (Longshot 4.0)](#install-longshot-40)).
+- **Classic Targeting for Longshot 4.0 (PC)**: [Classic-Targeting-v1.2-Longshot4.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.7/Classic-Targeting-v1.2-Longshot4.zip). Needs Classic Item Slots v1.4.7 for Longshot.
+- **The other mods** (Enemy Respawn, No Melee Auto-aim, Hit Sounds, Puzzle Chime, and Classic Targeting for Lichii): on the [v1.4.6 release](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/tag/v1.4.6).
 - **Longshot before 4.0 (PC)**: [Longshot-OoT-Mods-v3.1.zip](https://github.com/sonofsilvanus/OoTNS2-Classic-Item-Slots/releases/download/v1.4.6/Longshot-OoT-Mods-v3.1.zip) (see [Longshot (PC)](#longshot-pc) below).
 
 **[Download the latest version](../../releases/latest)**: `Classic-Item-Slots-vX.zip` (Switch buttons), `-Xbox` or
@@ -44,6 +46,12 @@ Version 1.4.6:
   * Disable Snap-to-Target: Link no longer homes or slides toward nearby enemies/objects when you swing without targeting.
   * Classic Hit Sounds: N64-style sword and projectile hit sounds.
   * Classic Puzzle Chime: the N64 puzzle-solved chime.
+
+### What's new in v1.4.7
+
+* Fixed the big "L" picture on the sword button when you have no sword.
+* Xbox version: the ocarina's A, B, X and Y notes now show Xbox letters (L and R stay as they are).
+* Classic Targeting is now available for Longshot 4.0.
 
 ### What's new in v1.4.6
 
@@ -105,7 +113,9 @@ Click both sticks together when playing or paused to enter edit mode. Controls a
 2. The mod has code, so it is marked Unsafe and starts off: switch it on and accept it.
 3. Start the game. The first start builds the mod's code into the game (a few minutes).
 
-Enemy Respawn, No Melee Auto-aim, Hit Sounds and Puzzle Chime: add their `-Lichii.zip` downloads the same way. Classic Targeting is not available for Longshot 4.0 yet.
+Enemy Respawn, No Melee Auto-aim, Hit Sounds and Puzzle Chime: add their `-Lichii.zip` downloads the same way. Classic Targeting: add `Classic-Targeting-v1.2-Longshot4.zip` (not the Lichii one). It needs Classic Item Slots v1.4.7 for Longshot installed and switched on.
+
+Updating from v1.4.6: uninstall the old Classic Item Slots on the Mods page first.
 
 ## Install (Longshot before 4.0)
 
